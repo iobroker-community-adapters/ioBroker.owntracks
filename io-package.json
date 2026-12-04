@@ -119,6 +119,7 @@
     },
     "platform": "Javascript/Node.js",
     "mode": "daemon",
+    "declareUsedResources": true,
     "icon": "owntracks.png",
     "extIcon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.owntracks/master/admin/owntracks.png",
     "keywords": [

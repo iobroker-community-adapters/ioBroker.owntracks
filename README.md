@@ -85,6 +85,7 @@ The name must be equal to DeviceID in OwnTracks app.
 -->
 
 ### **WORK IN PROGRESS**
+- (@GermanBluefox) The used ports (MQTT and the optional WebSocket port) are reported to js-controller 8, which warns when a port is used twice
 - (copilot) Adapter requires node.js >= 22.19.0 now
 - (copilot) Adapter requires node.js >= 22 now
 - (copilot) Adapter requires admin >= 7.7.22 now
