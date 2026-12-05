@@ -10,6 +10,7 @@ const createStreamServer = require('create-stream-server');
 const mqtt        = require('mqtt-connection');
 const sodium      = require('libsodium-wrappers');
 const net         = require('node:net');
+const { registerUsedResource } = require('./lib/usedResources');
 
 let adapter;
 let server;
@@ -639,6 +640,11 @@ function initMqttServer(config) {
             if (config.webSocket) {
                 adapter.log.info('Starting MQTT-WebSocket ' + (config.user ? 'authenticated ' : '') + 'server on port ' + (config.port + 1));
             }
+        }
+        // js-controller 8 lists the used ports per host and warns when another instance uses them too
+        const ports = config.webSocket ? [config.port, config.port + 1] : [config.port];
+        for (const port of ports) {
+            registerUsedResource(adapter, 'tcpPort', config.bind ? { port, bind: config.bind } : { port }).catch(() => {});
         }
     });
 }
