@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "owntracks",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "titleLang": {
       "en": "OwnTracks - Your location companion",
       "de": "OwnTracks - Ihr Standortbegleiter",
@@ -27,6 +27,19 @@
       "zh-cn": "OwnTracks允许您在ioBroker中跟踪自己的位置"
     },
     "news": {
+      "1.2.0": {
+        "en": "The used ports (MQTT and the optional WebSocket port) are reported to js-controller 8, which warns when a port is used twice\nAdapter requires node.js >= 22.19.0 now\nAdapter requires admin >= 7.7.22 now\nAdapter requires js-controller >= 6.0.11 now",
+        "de": "Die benutzten Ports (MQTT und der optionale WebSocket-Port) werden an js-controller 8 gemeldet, der warnt, wenn ein Port doppelt benutzt wird\nDer Adapter benötigt jetzt node.js >= 22.19.0\nDer Adapter benötigt jetzt admin >= 7.7.22\nDer Adapter benötigt jetzt js-controller >= 6.0.11",
+        "ru": "Используемые порты (MQTT и необязательный порт WebSocket) сообщаются js-controller 8, который предупреждает, если порт используется дважды\nТеперь адаптеру требуется node.js >= 22.19.0\nТеперь адаптеру требуется admin >= 7.7.22\nТеперь адаптеру требуется js-controller >= 6.0.11",
+        "pt": "As portas usadas (MQTT e a porta WebSocket opcional) são comunicadas ao js-controller 8, que avisa quando uma porta é usada duas vezes\nO adaptador agora requer node.js >= 22.19.0\nO adaptador agora requer admin >= 7.7.22\nO adaptador agora requer js-controller >= 6.0.11",
+        "nl": "De gebruikte poorten (MQTT en de optionele WebSocket-poort) worden gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt\nVoor de adapter is nu node.js >= 22.19.0 nodig\nAdapter vereist nu admin >= 7.7.22\nVoor de adapter is nu een js-controller >= 6.0.11 nodig",
+        "fr": "Les ports utilisés (MQTT et le port WebSocket optionnel) sont signalés à js-controller 8, qui avertit lorsqu'un port est utilisé deux fois\nL'adaptateur nécessite désormais node.js >= 22.19.0\nL'adaptateur nécessite désormais admin >= 7.7.22\nL'adaptateur nécessite désormais js-controller >= 6.0.11",
+        "it": "Le porte usate (MQTT e la porta WebSocket opzionale) vengono segnalate a js-controller 8, che avvisa quando una porta viene usata due volte\nL'adattatore ora richiede node.js >= 22.19.0\nL'adattatore ora richiede admin >= 7.7.22\nL'adattatore ora richiede js-controller >= 6.0.11",
+        "es": "Los puertos usados (MQTT y el puerto WebSocket opcional) se comunican a js-controller 8, que avisa cuando un puerto se usa dos veces\nEl adaptador ahora necesita node.js >= 22.19.0\nEl adaptador ahora necesita admin >= 7.7.22\nEl adaptador ahora necesita js-controller >= 6.0.11",
+        "pl": "Używane porty (MQTT i opcjonalny port WebSocket) są zgłaszane do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie\nAdapter wymaga teraz node.js >= 22.19.0\nAdapter wymaga teraz admin >= 7.7.22\nAdapter wymaga teraz js-controller >= 6.0.11",
+        "uk": "Використовувані порти (MQTT і необов'язковий порт WebSocket) повідомляються js-controller 8, який попереджає, коли порт використовується двічі\nТепер адаптеру потрібен node.js >= 22.19.0\nТепер адаптеру потрібен admin >= 7.7.22\nТепер адаптеру потрібен js-controller >= 6.0.11",
+        "zh-cn": "已使用的端口（MQTT 和可选的 WebSocket 端口）会报告给 js-controller 8，当一个端口被重复使用时它会发出警告\n适配器现在需要 node.js >= 22.19.0\n适配器现在需要 admin >= 7.7.22\n适配器现在需要 js-controller >= 6.0.11"
+      },
       "1.1.0": {
         "en": "Adapter requires node.js >= 18 and js-controller >= 5 now\nDependencies have been updated",
         "de": "Adapter benötigt node.js >= 18 und js-controller >= 5 jetzt\nAbhängigkeiten wurden aktualisiert",
@@ -99,18 +112,6 @@
         "es": "corregir roles para la detección de tipos\nAgregar Sentry para informes de fallas",
         "pl": "naprawić role do wykrywania typu\nDodaj Sentry do zgłaszania awarii",
         "zh-cn": "修复类型检测的角色\n添加 Sentry 以进行崩溃报告"
-      },
-      "1.0.0": {
-        "en": "respect \"bind\" configuration, also for IPv6",
-        "de": "Beachten Sie die \"Bind\" -Konfiguration auch für IPv6",
-        "ru": "соблюдайте конфигурацию \"привязки\", в том числе и для IPv6",
-        "pt": "respeitar a configuração \"bind\", também para IPv6",
-        "nl": "respecteer de \"bind\" -configuratie, ook voor IPv6",
-        "fr": "respecter la configuration \"bind\", également pour IPv6",
-        "it": "rispettare la configurazione \"bind\", anche per IPv6",
-        "es": "respetar la configuración \"bind\", también para IPv6",
-        "pl": "przestrzegaj konfiguracji „bind”, również dla IPv6",
-        "zh-cn": "尊重“绑定”配置，也适用于IPv6"
       }
     },
     "licenseInformation": {
