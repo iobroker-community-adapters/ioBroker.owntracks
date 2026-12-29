@@ -83,6 +83,9 @@ The name must be equal to DeviceID in OwnTracks app.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (GermanBluefox) Tests with Node.js 24 and 26 added (#452)
+
 ### 1.2.0 (2026-12-05)
 - (@GermanBluefox) The used ports (MQTT and the optional WebSocket port) are reported to js-controller 8, which warns when a port is used twice
 - (copilot) Adapter requires node.js >= 22.19.0 now
