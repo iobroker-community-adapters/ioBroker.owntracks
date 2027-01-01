@@ -9,3 +9,4 @@ tmp
 .travis.yml
 appveyor.yml
 package-lock.json
+CHANGELOG_OLD.md
